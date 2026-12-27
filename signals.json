@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-27T04:47:11Z",
- "count": 10,
+ "updated_at": "2026-12-27T12:54:14Z",
+ "count": 6,
  "signals": [
   {
    "symbol": "TAOUSDT",
@@ -8,20 +8,21 @@
    "side": "buy",
    "provider": "binance",
    "currency": "usdt",
-   "rating": 6.4,
+   "rating": 6.8,
    "verdict": "خرید",
-   "price": 181.0,
-   "change24h": 5.85,
-   "support": 180.0333,
-   "resistance": 182.8,
-   "rsi": 60.64,
-   "macd_hist": 1.179122969054125,
-   "vol_ratio": 0.21,
+   "price": 186.7,
+   "change24h": 5.67,
+   "support": 185.7,
+   "resistance": 189.65,
+   "rsi": 66.6,
+   "macd_hist": 1.2183885478899859,
+   "vol_ratio": 0.2,
    "notes": [
     "روند صعودی",
-    "RSI سالم صعودی"
+    "کمی اشباع خرید",
+    "ریسک/بازده خوب (نزدیک حمایت، فضای تا مقاومت)"
    ],
-   "time": "2026-12-27T04:44:00Z"
+   "time": "2026-12-27T12:47:35Z"
   },
   {
    "symbol": "SAHARA_IRT",
@@ -29,64 +30,21 @@
    "side": "buy",
    "provider": "nobitex",
    "currency": "irt",
-   "rating": 6.2,
+   "rating": 6.8,
    "verdict": "خرید",
-   "price": 1222.5,
-   "change24h": 9.25,
-   "support": 1221.1333,
-   "resistance": 1224.45,
-   "rsi": 65.0,
-   "macd_hist": 9.27023251907519,
-   "vol_ratio": 0.08,
+   "price": 1338.0,
+   "change24h": 12.64,
+   "support": 1334.9,
+   "resistance": 1345.3333,
+   "rsi": 73.71,
+   "macd_hist": 21.887435838708956,
+   "vol_ratio": 0.12,
    "notes": [
+    "روند صعودی",
     "مومنتوم MACD مثبت",
-    "RSI سالم صعودی"
+    "کمی اشباع خرید"
    ],
-   "time": "2026-12-27T04:44:45Z"
-  },
-  {
-   "symbol": "STRK_IRT",
-   "base": "STRK",
-   "side": "buy",
-   "provider": "nobitex",
-   "currency": "irt",
-   "rating": 6.1,
-   "verdict": "خرید",
-   "price": 18080.0,
-   "change24h": -0.21,
-   "support": 17930.0,
-   "resistance": 18500.0,
-   "rsi": 58.98,
-   "macd_hist": -170.54804669873192,
-   "vol_ratio": 0.03,
-   "notes": [
-    "روند صعودی",
-    "RSI سالم صعودی",
-    "ریسک/بازده خوب (نزدیک حمایت، فضای تا مقاومت)"
-   ],
-   "time": "2026-12-27T04:45:54Z"
-  },
-  {
-   "symbol": "PUMP_IRT",
-   "base": "PUMP",
-   "side": "buy",
-   "provider": "nobitex",
-   "currency": "irt",
-   "rating": 5.7,
-   "verdict": "خنثی",
-   "price": 903.01,
-   "change24h": 0.03,
-   "support": 902.565,
-   "resistance": 906.0633,
-   "rsi": 60.86,
-   "macd_hist": -3.3244560710164883,
-   "vol_ratio": 0.01,
-   "notes": [
-    "روند صعودی",
-    "RSI سالم صعودی",
-    "ریسک/بازده خوب (نزدیک حمایت، فضای تا مقاومت)"
-   ],
-   "time": "2026-12-27T04:45:49Z"
+   "time": "2026-12-27T12:48:46Z"
   },
   {
    "symbol": "COW_IRT",
@@ -94,20 +52,41 @@
    "side": "buy",
    "provider": "nobitex",
    "currency": "irt",
-   "rating": 5.4,
+   "rating": 5.8,
    "verdict": "خنثی",
-   "price": 31991.0,
-   "change24h": -3.61,
-   "support": 31875.0,
-   "resistance": 32151.0,
-   "rsi": 55.49,
-   "macd_hist": -202.03251067809458,
+   "price": 32628.0,
+   "change24h": -1.57,
+   "support": 32200.0,
+   "resistance": 33344.75,
+   "rsi": 61.01,
+   "macd_hist": -168.7561703166865,
    "vol_ratio": 0.0,
    "notes": [
     "روند صعودی",
     "RSI سالم صعودی"
    ],
-   "time": "2026-12-27T04:45:58Z"
+   "time": "2026-12-27T12:51:04Z"
+  },
+  {
+   "symbol": "BTC_IRT",
+   "base": "BTC",
+   "side": "buy",
+   "provider": "nobitex",
+   "currency": "irt",
+   "rating": 5.4,
+   "verdict": "خنثی",
+   "price": 14501582239.0,
+   "change24h": 1.18,
+   "support": 14454542591.3333,
+   "resistance": 14767526114.5,
+   "rsi": 62.02,
+   "macd_hist": -16497935.31302312,
+   "vol_ratio": 0.11,
+   "notes": [
+    "RSI سالم صعودی",
+    "ریسک/بازده خوب (نزدیک حمایت، فضای تا مقاومت)"
+   ],
+   "time": "2026-12-27T12:47:53Z"
   },
   {
    "symbol": "BNBUSDT",
@@ -117,101 +96,39 @@
    "currency": "usdt",
    "rating": 5.2,
    "verdict": "خنثی",
-   "price": 467.8,
-   "change24h": 1.54,
+   "price": 469.7,
+   "change24h": 0.71,
    "support": 463.4,
-   "resistance": 468.8,
-   "rsi": 58.82,
-   "macd_hist": -0.3728468054521814,
-   "vol_ratio": 0.09,
+   "resistance": 472.1,
+   "rsi": 59.9,
+   "macd_hist": -0.16374991132577854,
+   "vol_ratio": 0.12,
    "notes": [
     "مومنتوم MACD منفی",
     "ریسک/بازده شورت خوب (نزدیک مقاومت، فضای تا حمایت)"
    ],
-   "time": "2026-12-27T04:44:01Z"
+   "time": "2026-12-27T12:47:36Z"
   },
   {
-   "symbol": "ORCA_IRT",
-   "base": "ORCA",
+   "symbol": "ETH_IRT",
+   "base": "ETH",
    "side": "buy",
-   "provider": "nobitex",
-   "currency": "irt",
-   "rating": 5.2,
-   "verdict": "خنثی",
-   "price": 296768.0,
-   "change24h": -3.95,
-   "support": 296629.0,
-   "resistance": 298392.3333,
-   "rsi": 53.04,
-   "macd_hist": 838.5848189551616,
-   "vol_ratio": 0.11,
-   "notes": [
-    "RSI سالم صعودی",
-    "ریسک/بازده خوب (نزدیک حمایت، فضای تا مقاومت)"
-   ],
-   "time": "2026-12-27T04:45:00Z"
-  },
-  {
-   "symbol": "ZECUSDT",
-   "base": "ZEC",
-   "side": "short",
-   "provider": "binance",
-   "currency": "usdt",
-   "rating": 5.1,
-   "verdict": "خنثی",
-   "price": 808.3,
-   "change24h": 1.61,
-   "support": 801.52,
-   "resistance": 809.62,
-   "rsi": 62.2,
-   "macd_hist": -3.724374728279031,
-   "vol_ratio": 0.06,
-   "notes": [
-    "مومنتوم MACD منفی",
-    "RSI بالا",
-    "ریسک/بازده شورت خوب (نزدیک مقاومت، فضای تا حمایت)"
-   ],
-   "time": "2026-12-27T04:43:58Z"
-  },
-  {
-   "symbol": "MOVE_IRT",
-   "base": "MOVE",
-   "side": "buy",
-   "provider": "nobitex",
-   "currency": "irt",
-   "rating": 5.1,
-   "verdict": "خنثی",
-   "price": 1249.0,
-   "change24h": -20.94,
-   "support": 1244.0,
-   "resistance": 1259.6667,
-   "rsi": 53.91,
-   "macd_hist": 4.363662394725523,
-   "vol_ratio": 0.03,
-   "notes": [
-    "RSI سالم صعودی"
-   ],
-   "time": "2026-12-27T04:44:35Z"
-  },
-  {
-   "symbol": "ZIL_IRT",
-   "base": "ZIL",
-   "side": "short",
    "provider": "nobitex",
    "currency": "irt",
    "rating": 5.0,
    "verdict": "خنثی",
-   "price": 296.0,
-   "change24h": -2.95,
-   "support": 292.5,
-   "resistance": 297.5,
-   "rsi": 48.7,
-   "macd_hist": -4.228857803194895,
-   "vol_ratio": 0.0,
+   "price": 463000000.0,
+   "change24h": 0.99,
+   "support": 462487450.0,
+   "resistance": 464587922.1667,
+   "rsi": 59.34,
+   "macd_hist": -160672.4670459479,
+   "vol_ratio": 0.05,
    "notes": [
-    "مومنتوم MACD منفی"
+    "RSI سالم صعودی",
+    "ریسک/بازده خوب (نزدیک حمایت، فضای تا مقاومت)"
    ],
-   "time": "2026-12-27T04:45:13Z"
+   "time": "2026-12-27T12:48:15Z"
   }
  ],
  "active": []
